@@ -1,0 +1,13 @@
+{
+ "setup": "Pick a robot or a spaceship, and put it on your spot!",
+ "which": "Which piece is that? Tap the picture.",
+ "ready": "Everybody's ready! Press play.",
+ "start": "Shh! The monsters are hiding. Shine your light!",
+ "end": "Goodnight, monsters!",
+ "pair": "You found one! Now find its friend.",
+ "notme": "Not that one! Look at your picture.",
+ "shy": "Look! A big shy monster. Everybody shine your light on it!",
+ "laugh": "Hee hee hee! That tickles!",
+ "more": "More monsters are hiding. Go and find them!",
+ "party": "Lights on! Monster party! Tap the monsters!"
+}
